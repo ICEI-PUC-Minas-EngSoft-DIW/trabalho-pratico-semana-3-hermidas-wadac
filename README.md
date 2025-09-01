@@ -8,10 +8,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Davi Hermidas Lage Brandão
+- Matricula: 899762
+- Proposta de projeto escolhida: Pessoas e Produções
+- Breve descrição sobre seu projeto: O meu projeto gira em torno da escritora e roteirista britânica J. K Rowling, famosa pelas obras da serie "Harry Potter", mas com diversas outras obras de qualidade similiar. A aplicção web servirá para ajudar as pessoas a ver os livros da autora e a sinopse delas, assim como o estilo de conteudo das mesmas. A aplicção terá uma aparencia chamativa e acolhedora, mantendo o ar de profissionalismo
 
 
 ## Print do(s) wireframe(s) criado
